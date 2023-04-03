@@ -12,3 +12,4 @@
 **기능               Method   url**
 * 위,경도 저장        <Post>   /gps/save
 * 저장된 값 가져오기   <Get>   /gps/mark
+* 회원 별 방문한 동 반환 <Get> /gps/visited_place
