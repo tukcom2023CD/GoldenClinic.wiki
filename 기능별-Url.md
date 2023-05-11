@@ -16,8 +16,10 @@
 
 # coordController
 **기능               Method   url**
+
 경계 데이터 로드     <GET>    /api/vworld/req/data
 
 # RecommendController
 **기능               Method   url**
+
 경계 데이터 로드     <Post>    /bbgg/placesave
